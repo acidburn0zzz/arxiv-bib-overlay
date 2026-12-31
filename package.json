@@ -12,10 +12,10 @@
     "mobx-react-devtools": "^6.1.1",
     "react": "^16.8.6",
     "react-dom": "^16.8.6",
-    "react-scripts-ts": "^3.1.0",
+    "react-scripts-ts": "^4.0.8",
     "tslint": "^5.18.0",
     "unidecode": "^0.1.8",
-    "xmldom": "^0.1.27",
+    "xmldom": "^0.6.0",
     "xpath": "^0.0.27"
   },
   "scripts": {
